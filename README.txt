@@ -25,3 +25,9 @@ makes that falling characters look, search it up its tuff
 
 sudo apt install cmatrix
 cmatrix
+
+Plocate:
+EZ LOCATER
+
+sudo apt install plocate
+sudo locate /Whatever/whatever
