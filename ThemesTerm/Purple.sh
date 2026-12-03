@@ -1,58 +1,50 @@
 #!/bin/bash
 
-sudo echo "
-/* =====================================
-   MIDNIGHT VALOR
-   GTK 3 - Debian GNOME
-   ===================================== */
 
-/* Main header bar */
+echo "/* MIDNIGHT VALOR */
+
+/* Header bar */
 headerbar {
-    background-color: #080C1F;
     background-image: none;
+    background-color: #080C1F;
     color: #D6C5FF;
     border-bottom: 1px solid #30205B;
-    box-shadow: none;
 }
 
-/* Header title */
-headerbar .title,
-headerbar .subtitle,
-headerbar label {
+headerbar:backdrop {
+    background-image: none;
+    background-color: #080C1F;
     color: #D6C5FF;
 }
 
-/* Header icons and buttons */
+headerbar * {
+    color: #D6C5FF;
+}
+
+/* Header icons */
 headerbar button {
     color: #A77BFF;
-    background-color: transparent;
+    background-color: #080C1F;
     background-image: none;
     border-color: transparent;
     box-shadow: none;
 }
 
-/* Icon colour */
 headerbar button image {
     color: #A77BFF;
 }
 
-/* Header button hover */
+/* Hover effect */
 headerbar button:hover {
     color: #43BFC0;
     background-color: #211747;
-    background-image: none;
 }
 
-/* Header button pressed */
+/* Pressed effect */
 headerbar button:active {
     color: #D6C5FF;
     background-color: #30205B;
-    background-image: none;
 }
-
-/* =====================================
-   SCROLLBAR
-   ===================================== */
 
 /* Scrollbar background */
 scrollbar {
@@ -73,27 +65,30 @@ scrollbar slider {
     border-radius: 10px;
     min-width: 8px;
     min-height: 30px;
-    box-shadow: none;
 }
 
 /* Scrollbar hover */
 scrollbar slider:hover {
     background-color: #A77BFF;
-    background-image: none;
 }
 
-/* Scrollbar active */
+/* Scrollbar dragging */
 scrollbar slider:active {
     background-color: #43BFC0;
-    background-image: none;
 }
 
-/* =====================================
-   FOCUS ACCENTS
-   ===================================== */
-
-*:focus {
-    outline-color: #43BFC0;
+/* Header title */
+headerbar .title {
+    color: #D6C5FF;
 }
 
+/* Header subtitle */
+headerbar .subtitle {
+    color: #A77BFF;
+}
+
+/* Header labels */
+headerbar label {
+    color: #D6C5FF;
+}
 " > ~/.config/gtk-3.0/gtk.css
