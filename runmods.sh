@@ -7,7 +7,7 @@ sudo apt install \
    cmatrix
 
 mkdir -p ~/.config/gtk-3.0
-nano ~/.config/gtk-3.0/gtk.css
+touch ~/.config/gtk-3.0/gtk.css
 
 echo "headerbar {
     background-image: none;
